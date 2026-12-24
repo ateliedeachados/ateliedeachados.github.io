@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo de Ofertas · Ateliê de Achados</title>
+<meta name="description" content="Achadinhos da Shopee para deixar sua casa linda gastando pouco. Entre grátis no nosso grupo de ofertas no WhatsApp.">
+<meta name="theme-color" content="#fbe3cb">
+<meta property="og:title" content="Grupo de Ofertas · Ateliê de Achados">
+<meta property="og:description" content="Achadinhos da Shopee com desconto de verdade, todo dia no WhatsApp. É grátis!">
+<meta property="og:image" content="https://ateliedeachados.github.io/logo.jpg">
+<link rel="icon" href="logo.jpg">
+<style>
+@font-face { font-family: Caprasimo; src: url(Caprasimo-Regular.ttf); font-display: swap; }
+@font-face { font-family: Poppins; font-weight: 500; src: url(Poppins-Medium.ttf); font-display: swap; }
+@font-face { font-family: Poppins; font-weight: 600; src: url(Poppins-SemiBold.ttf); font-display: swap; }
+:root { --creme: #fdf5e9; --dourado: #ffc861; --linha: rgba(255, 200, 97, .34); --cartao: rgba(255, 226, 190, .09); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh; color: var(--creme);
+  background: #48150a linear-gradient(180deg, #7a2812 0, #5a1c0c 420px, #3d1108 100%) no-repeat;
+  font: 500 16px/1.5 Poppins, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+main { width: 100%; max-width: 440px; margin: 0 auto; padding: 22px 18px 40px; text-align: center; }
+.logo { display: block; width: 168px; height: 168px; margin: 0 auto; border-radius: 50%; box-shadow: 0 14px 34px rgba(0, 0, 0, .35); }
+.selo { display: inline-flex; align-items: center; gap: 9px; margin-top: 22px; padding: 6px 16px; border: 1px solid var(--linha); border-radius: 99px; background: var(--cartao); color: #ffe2ad; font-size: 14px; font-weight: 600; }
+.selo::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #2fdc74; }
+h1 { margin-top: 12px; font: 400 35px/1.12 Caprasimo, Georgia, serif; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--dourado); }
+.faixa { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 18px; padding: 12px 16px; border: 1px solid var(--linha); border-radius: 18px; background: var(--cartao); text-align: left; font-size: 15px; line-height: 1.35; }
+.faixa strong { flex-shrink: 0; color: var(--dourado); font: 400 24px/1.1 Caprasimo, Georgia, serif; }
+.botao { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; padding: 19px 18px; border-radius: 18px; background: #0f7f3f; color: #fff; font-size: 18px; font-weight: 600; line-height: 1.2; text-decoration: none; box-shadow: 0 10px 26px rgba(0, 0, 0, .3); }
+.botao:active { transform: translateY(2px); }
+.botao:focus-visible { outline: 3px solid var(--dourado); outline-offset: 3px; }
+.botao svg { width: 28px; height: 28px; flex-shrink: 0; }
+.botao { animation: pulsar 2.4s ease-in-out infinite; }
+@keyframes pulsar { 50% { transform: scale(1.025); } }
+.vantagens { list-style: none; margin-top: 22px; text-align: left; }
+.vantagens li { display: flex; align-items: center; gap: 12px; padding: 5px 0; font-weight: 600; }
+.vantagens svg { width: 30px; height: 30px; padding: 7px; border-radius: 50%; background: rgba(255, 200, 97, .16); flex-shrink: 0; }
+.quadro { margin-top: 26px; padding: 20px 14px 14px; border: 1px solid var(--linha); border-radius: 22px; background: var(--cartao); }
+footer p, .quadro h2 { text-wrap: balance; }
+.quadro h2 { font-size: 16px; font-weight: 600; }
+.quadro ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.quadro li { overflow: hidden; padding-bottom: 10px; border-radius: 14px; background: var(--creme); color: #8c2f15; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.quadro img { display: block; width: 100%; height: auto; margin-bottom: 9px; background: #fff; }
+.quadro li strong { display: block; color: #b23f1e; font: 400 23px/1.2 Caprasimo, Georgia, serif; }
+.quadro p { margin-top: 12px; color: #e9c9b4; font-size: 13px; }
+footer { margin-top: 24px; color: #e9c9b4; font-size: 13px; }
+
+/* Versão clara */
+body { color: #4a2a1e; background: #fdf5e9 linear-gradient(180deg, #fbe3cb 0, #fdf5e9 380px) no-repeat; }
+.logo { box-shadow: 0 10px 28px rgba(140, 47, 21, .18); }
+.selo { background: #fff; border-color: #eccdb4; color: #8c2f15; }
+.selo::before { background: #1fa855; }
+h1 { color: #4a2a1e; }
+h1 em, .faixa strong { color: #b23f1e; }
+.faixa, .quadro { background: #fff; border-color: #eccdb4; }
+.botao { box-shadow: 0 8px 20px rgba(15, 127, 63, .28); }
+.vantagens svg { background: #f9dcc6; stroke: #b23f1e; }
+.quadro { background: #f9dcc6; }
+.quadro li { background: #fff; }
+.quadro p, footer { color: #6f4636; }
+/* Prints do grupo: arrasta para o lado */
+.quadro { padding-left: 0; padding-right: 0; }
+.quadro > h2, .quadro > p { padding: 0 14px; }
+.quadro .prints { display: flex; align-items: flex-start; gap: 12px; padding: 0 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.prints::-webkit-scrollbar { display: none; }
+.quadro .prints li { flex: 0 0 86%; scroll-snap-align: start; font-size: 16px; }
+.quadro b { display: block; }
+/* Setinhas: só aparecem no computador (com mouse) */
+.carrossel { position: relative; }
+.seta { display: none; position: absolute; top: 200px; width: 46px; height: 46px; border: 0; border-radius: 50%; background: #fff; color: #8c2f15; font: 700 24px/1 Arial, sans-serif; box-shadow: 0 3px 12px rgba(0,0,0,.35); cursor: pointer; z-index: 1; }
+.seta.volta { left: 6px; } .seta.vai { right: 6px; }
+.seta:disabled { opacity: 0; pointer-events: none; }
+@media (hover: hover) and (pointer: fine) { .seta { display: block; } }
+/* Botão no final, depois dos prints */
+.quadro + .botao { margin-top: 24px; }
+@media (max-width: 359px) { h1 { font-size: 30px; } .faixa { font-size: 13px; } .faixa strong { font-size: 19px; } .botao { font-size: 16px; } .quadro li { font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) { .botao { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.jpg" alt="Ateliê de Achados" width="168" height="168">
+  <p class="selo">Grupo gratuito no WhatsApp</p>
+  <h1>Sua casa mais linda, <em>pagando pouco!</em></h1>
+
+  <div class="faixa"><span>Achadinhos da Shopee com desconto de verdade</span><strong>100% grátis</strong></div>
+
+  <a class="botao" href="https://chat.whatsapp.com/HTioqqGLq5IBYmhbNKMSn3">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.3 16 5.3S27 10 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.300-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.400 3.600 5.800 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.100.1.6-.1 2-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.1-.3-.2-.6-.4z"/></svg>
+    Quero entrar no grupo
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+  </a>
+
+  <ul class="vantagens">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc861" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Ofertas novas todos os dias</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc861" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Só produtos bem avaliados</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc861" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Sem spam, e você sai quando quiser</li>
+  </ul>
+
+  <section class="quadro">
+    <h2>Veja como são as ofertas no grupo</h2>
+    <div class="carrossel">
+    <ul class="prints" tabindex="0" aria-label="Prints do grupo">
+      <li><img src="print-potes.jpg" alt="Print do grupo: Potes herméticos por R$ 39,90" width="760" height="1259"><b>Potes herméticos</b><strong>R$ 39,90</strong></li>
+      <li><img src="print-escorredor.jpg" alt="Print do grupo: Escorredor de louça por R$ 63,99" width="760" height="980"><b>Escorredor de louça</b><strong>R$ 63,99</strong></li>
+      <li><img src="print-lixeira.jpg" alt="Print do grupo: Lixeira com tampa, 5 L por R$ 41,99" width="760" height="981"><b>Lixeira com tampa, 5 L</b><strong>R$ 41,99</strong></li>
+      <li><img src="print-airfryer.jpg" alt="Print do grupo: Air fryer Britânia, 4,2 L por R$ 209,90" width="760" height="972"><b>Air fryer Britânia, 4,2 L</b><strong>R$ 209,90</strong></li>
+    </ul>
+    <button class="seta volta" type="button" aria-label="Print anterior">‹</button>
+    <button class="seta vai" type="button" aria-label="Próximo print">›</button>
+    </div>
+    <p>Passe para o lado para ver mais →</p>
+    <p>Prints do dia 23/12/2026. Os preços podem mudar a qualquer momento.</p>
+  </section>
+
+  <a class="botao" href="https://chat.whatsapp.com/HTioqqGLq5IBYmhbNKMSn3">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.3 16 5.3S27 10 27 15.8s-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.300-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.400 3.600 5.800 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.100.1.6-.1 2-.8 2.200-1.600.3-.8.3-1.400.2-1.600-.1-.1-.3-.2-.6-.4z"/></svg>
+    Quero entrar no grupo
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+  </a>
+
+  <footer>
+    <p>Grupo independente, sem vínculo oficial com a Shopee.</p>
+    <p>@atelie.deachados</p>
+  </footer>
+</main>
+<script>
+(function () {
+  var p = document.querySelector('.prints'), volta = document.querySelector('.volta'), vai = document.querySelector('.vai');
+  function anda(lado) { p.scrollBy({ left: lado * (p.children[1].offsetLeft - p.children[0].offsetLeft), behavior: 'smooth' }); }
+  function atualiza() { volta.disabled = p.scrollLeft < 5; vai.disabled = p.scrollLeft + p.clientWidth > p.scrollWidth - 5; }
+  volta.onclick = function () { anda(-1); };
+  vai.onclick = function () { anda(1); };
+  p.addEventListener('scroll', atualiza);
+  addEventListener('load', atualiza);
+  atualiza();
+})();
+</script>
+</body>
+</html>
